@@ -1,19 +1,14 @@
-# sentrydesk releases
+# sentrydesk releases (Deprecated)
 
-This is the official home for sentrydesk agents releases on Windows.
+> **Notice:** Agent releases have moved to dedicated repositories so **lens** and **scribe** can be updated independently.
 
-If your administrator has asked you to install sentrydesk agents on your machine, you're in the right place.
+## New Release Repositories
 
-## How to Install Lens/Scribe
+Download the latest Windows installers and view release notes in each agent's dedicated repository:
 
-1. Go to the [Releases](../../releases) page
-2. Download the latest installer for either `sentrydesk-agent-version-setup.exe`
-3. Run the installer
-4. Launch the agent from your Start menu or desktop
-5. Enter the Workstation ID your administrator gave you and click **Link Device**
+- **sentrydesk lens:** [itsfsl/sentrydesk-lens-releases](https://github.com/itsfsl/sentrydesk-lens-releases/releases/latest)
+- **sentrydesk scribe:** [itsfsl/sentrydesk-scribe-releases](https://github.com/itsfsl/sentrydesk-scribe-releases/releases/latest)
 
-That's all you need to do. Agents will handle the rest.
+## Why This Repository Is Still Here
 
-## Having trouble?
-
-Contact your administrator or reach out to sentrydesk support.
+This repository is kept online for legacy installations (`v1.0.1` and earlier) so they can automatically upgrade to `v1.0.2` and transition to the new repositories above. No new releases will be published here.
